@@ -1,43 +1,54 @@
-
-/* Your CSS Code here. */
 * {
-  box-sizing:border-box;
+    box-sizing: border-box;
 }
+
 body {
-    font-family: Arial;
-	background: white;
-	display: content-box;
-
-	justify-content:center;
-	align-items:center;
-	min-height:100vh;
-	margin:2px;
-}
-.container {
-	background:white;
-	padding:25px;
-	width:350px;
-	border-radius: 10px;
-	box-shadow: 0 4px 2px #0000020;
-	
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
 }
 
-input {
-	width: 350px;
-	padding: 10px;
-	margin:8px 0 15px;
-	border: 1px solid grey;
-	border-radius:10px;
+form {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin: 10px 5px;
 }
 
 button {
-	width: 100%;
-	padding:12px;
-	background:grey;
-    color:white;
-	
-}
-button:hover {
-	background:darkblue;
+    width: 100%;
+    padding: 12px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
+button:hover {
+    background: darkblue;
+}
