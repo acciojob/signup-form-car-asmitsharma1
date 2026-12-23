@@ -1,2 +1,43 @@
 
 /* Your CSS Code here. */
+* {
+  box-sizing:border-box;
+}
+body {
+    font-family: Arial;
+	background: white;
+	display: content-box;
+
+	justify-content:center;
+	align-items:center;
+	min-height:100vh;
+	margin:2px;
+}
+.container {
+	background:white;
+	padding:25px;
+	width:350px;
+	border-radius: 10px;
+	box-shadow: 0 4px 2px #0000020;
+	
+}
+
+input {
+	width: 350px;
+	padding: 10px;
+	margin:8px 0 15px;
+	border: 1px solid grey;
+	border-radius:10px;
+}
+
+button {
+	width: 100%;
+	padding:12px;
+	background:grey;
+    color:white;
+	
+}
+button:hover {
+	background:darkblue;
+}
+
